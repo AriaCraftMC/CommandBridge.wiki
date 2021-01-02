@@ -11,5 +11,5 @@ Compatable: 1.1-BETA
 9. Done!
 
 ***
-Further reading:
+Further reading:  
 How to send a command to BungeeCord: https://github.com/SouthplexStudio/CommandBridge/wiki/FAQ:-How-to-send-a-command-to-BungeeCord
