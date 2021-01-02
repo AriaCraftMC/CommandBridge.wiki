@@ -17,6 +17,7 @@ Security:
     ...
     enableTempban: true
     maxLoginTries: 5
-    customCommand: '/sendcmd %password% tempban %player% 1d'
+    customCommand: '/sendcmd PaSSWorD tempban %player% 1d'
 ```
-This will execute`/tempban %player% 1d`on BungeeCord instance when a player enter the wrong password too many times.
+This will execute`/tempban %player% 1d`on BungeeCord instance when a player enter the wrong password too many times.  
+(`PaSSWorD`replace for the password you'd set in the BungeeCord `plugin/CommandBridge/config.yml` file)
