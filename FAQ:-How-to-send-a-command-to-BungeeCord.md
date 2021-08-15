@@ -1,7 +1,7 @@
 Compatable: v1.2-x  
 ***
 Here's what you need to do:  
-1. Remember: Players without permission OR not open `enable-player-command` in configuration cannot send any command to BungeeCord through this plugin.  
+1. Remember: Players without permission OR not open `enable-player-command` in configuration cannot send any command to other server through this plugin.  
 2. When you need to execute a command on BungeeCord instance through a Spigot plugin(such as AuthMe, AntiCheat, etc.), you can use the following command in the plugin's command section:
 ```
 /sendcmd alert helloworld
