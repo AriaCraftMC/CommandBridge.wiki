@@ -15,5 +15,5 @@ Note: You should configure `plugin/MQEasy/config.yml` if you are using MessageQu
 
 ***
 Further reading:  
-How to send a command to BungeeCord: https://github.com/SouthplexStudio/CommandBridge/wiki/FAQ:-How-to-send-a-command-to-BungeeCord
+How to send a command to BungeeCord: https://github.com/SouthplexStudio/CommandBridge/wiki/FAQ:-How-to-send-a-command-to-BungeeCord  
 MQEasy Wiki: https://github.com/jingwenMC/MQEasy/wiki
