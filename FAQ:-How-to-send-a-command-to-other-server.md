@@ -16,3 +16,7 @@ scts
 sctsbungee (Bungeecord only)
 sctsbukkit (Bukkit only)
 ```
+***
+Further Reading:  
+Installing EasyMQ: https://github.com/jingwenMC/MQEasy/wiki/Installation  
+Configuring EasyMQ: https://github.com/jingwenMC/MQEasy/wiki/Configuration  
