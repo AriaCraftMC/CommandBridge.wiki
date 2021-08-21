@@ -7,6 +7,7 @@ Here's what you need to do:
 /sendcmd alert helloworld
 ``` 
 NOTE: You should set the password in the Spigot `plugin/CommandBridge/config.yml` file as same as you'd set in the BungeeCord `plugin/CommandBridge/config.yml` file  
+_If you are using "MessageQueue" mode, dependency [MQEasy](https://www.spigotmc.org/resources/mqeasy-messaging-api-1-8-1-17-x.95415/) was required._
 
 Use AuthMe as an example:
 ```yaml
