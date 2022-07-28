@@ -15,6 +15,6 @@ Note: You should configure `plugin/MQEasy/config.yml` if you are using MessageQu
 
 ***
 Further Reading:  
-Sending a command to BungeeCord: https://github.com/SouthplexStudio/CommandBridge/wiki/FAQ:-How-to-send-a-command-to-BungeeCord  
+Sending a command to BungeeCord: https://github.com/AriaCraftMC/CommandBridge/wiki/FAQ:-How-to-send-a-command-to-BungeeCord  
 Installing EasyMQ: https://github.com/jingwenMC/MQEasy/wiki/Installation  
 Configuring EasyMQ: https://github.com/jingwenMC/MQEasy/wiki/Configuration  
